@@ -16,4 +16,14 @@ public class SimpleCalculatorTest {
 		SimpleCalculator calc = new SimpleCalculator();
 		assertEquals(calc.subtract(5, 3), 2);
 	}
+	@Test
+	public void testMultipy() {
+		SimpleCalculator calc = new SimpleCalculator();
+		assertEquals(calc.multipy(2, 1), 2);
+	}
+	@Test
+	public void testDivide() {
+		SimpleCalculator calc = new SimpleCalculator();
+		assertEquals(calc.divide(6, 3), 2);
+	}
 }
